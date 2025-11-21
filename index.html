@@ -61,13 +61,16 @@
       height: 140px;
       border-radius: 10px;
       background: radial-gradient(circle at 20% 0, #3f5f3a, #050505);
+      overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 0.8rem;
-      color: #ddd;
-      text-align: center;
-      padding: 8px;
+    }
+    .hero-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
     section {
       margin-bottom: 20px;
@@ -148,108 +151,121 @@
         <div class="tag">Verkauf aufgrund Fahrzeugwechsel (kein Notverkauf)</div>
       </div>
       <div class="hero-img">
-        Platzhalter für Fahrzeugfoto<br>(Bullitt seitlich oder 3/4-Ansicht)
+        <img src="bullitt-hero.jpg" alt="Ford Mustang BULLITT LP 1824 seitliche Ansicht">
       </div>
     </header>
 
     <section>
-      <h2>Kurzprofil</h2>
+      <h2>Basisdaten</h2>
       <div class="grid">
         <ul>
-          <li><span class="label">Modell:</span> Ford Mustang Bullitt, manuelles Getriebe</li>
-          <li><span class="label">Baujahr / EZ:</span> 04/2020 (Beispiel anpassen)</li>
-          <li><span class="label">Motor:</span> V8, [PS eintragen], Schalter</li>
-          <li><span class="label">Kilometerstand:</span> ca. [km-Stand eintragen]</li>
-          <li><span class="label">Vorbesitzer:</span> 2 (ich bin dritter Halter)</li>
+          <li><span class="label">Modell:</span> Ford Mustang BULLITT (LP 1824)</li>
+          <li><span class="label">Baujahr / Erstzulassung:</span> April 2020</li>
+          <li><span class="label">Motor:</span> 5.0&nbsp;V8, 460&nbsp;PS, manuelles Getriebe</li>
+          <li><span class="label">Kraftstoff:</span> Benzin</li>
+          <li><span class="label">Kilometerstand:</span> ca. 26.850&nbsp;km</li>
+          <li><span class="label">Vorbesitzer:</span> 2 (ich selbst bin der dritte Halter)</li>
         </ul>
-        <p class="note">
-          Seltenes Bullitt-Sondermodell in <span class="highlight">Dark Highland Green</span>,
-          als bewusst genutztes, gepflegtes Fahrzeug – kein Showcar, aber klar im Liebhaberbereich.
-        </p>
-      </div>
-    </section>
-
-    <section>
-      <h2>Farbe & Innenraum</h2>
-      <div class="grid">
         <ul>
           <li><span class="label">Außenfarbe:</span> Dark Highland Green (Montana-Grün Metallic)</li>
           <li><span class="label">Innenraum:</span> schwarzes Leder mit grünen Ziernähten</li>
           <li><span class="label">Komfort:</span> Sitzheizung &amp; Sitzbelüftung vorn, Lenkradheizung</li>
           <li><span class="label">Ambiente:</span> Multicolor-Ambientebeleuchtung im Innenraum</li>
         </ul>
+      </div>
+      <p class="note">
+        Im Innenraum dominieren schwarze Ledersitze mit dezenten grünen Ziernähten – passend zum Dark Highland Green außen.
+        Vorn stehen Sitzheizung und Sitzbelüftung zur Verfügung, dazu eine Lenkradheizung und eine Multicolor-Ambientebeleuchtung,
+        die den Innenraum je nach Stimmung unterschiedlich akzentuiert.
+      </p>
+    </section>
+
+    <section>
+      <h2>Ausstattung &amp; Besonderheiten</h2>
+      <div class="grid">
+        <ul>
+          <li><span class="label">Fahrwerk:</span> MagneRide-Fahrwerk</li>
+          <li><span class="label">Assistenz:</span> Adaptive Cruise Control (ACC)</li>
+          <li><span class="label">Navigation:</span> integriertes Navigationssystem</li>
+          <li><span class="label">Audio:</span> Bang &amp; Olufsen Premium Sound System, 12 Lautsprecher inkl. Subwoofer, ca. 1.000&nbsp;W Gesamtleistung</li>
+        </ul>
         <p class="note">
-          Klassisches Dark Highland Green außen, dazu ein klar gehaltener Innenraum mit Leder,
-          dezenten grünen Akzenten und voll alltagstauglicher Komfortausstattung.
+          Der Mustang Bullitt ist ein limitiertes Sondermodell auf Basis des Mustang GT. Für die Modelljahre 2019 und 2020 wurden
+          weltweit nur rund <span class="highlight">8.000 Fahrzeuge</span> produziert – ein Bruchteil der normalen Mustang-Stückzahlen.
+          Ein kleines Kontingent ging als links gelenkte EU-Version nach Europa und war in Deutschland bereits kurz nach Marktstart
+          über die Ford Stores ausverkauft. Entsprechend selten tauchen Bullitt-Modelle heute auf dem deutschen Markt auf.
+          Dieser BULLITT trägt die Nummer <span class="highlight">LP&nbsp;1824</span> (Limited Production) und ist im Originalzustand,
+          nichts am Fahrzeug ist „verbastelt“.
         </p>
       </div>
     </section>
 
     <section>
-      <h2>Ausstattung & Highlights</h2>
-      <div class="grid">
-        <ul>
-          <li><span class="label">Audio:</span> B&amp;O Premium Sound System, 12 Lautsprecher inkl. Subwoofer, ca. 1.000 W</li>
-          <li><span class="label">Fahrcharakter:</span> V8-Sound, manuelles Getriebe, sehr direkte Fahrerfahrung, besonders auf der Landstraße</li>
-          <li><span class="label">Nutzung:</span> bewusst genutzter Daily Driver, kein Tracktool</li>
-        </ul>
-        <p class="note">
-          Understatement im Auftritt, „Headturner“, sobald der V8 läuft – der Bullitt ist kein nervöses Showobjekt,
-          sondern ein echter Fahrerwagen.
-        </p>
-      </div>
-    </section>
-
-    <section>
-      <h2>Technik & Wartung</h2>
-      <div class="grid">
-        <ul>
-          <li><span class="label">HU/AU:</span> neu – TÜV am 14.11.2025 ohne Beanstandungen erneuert</li>
-          <li><span class="label">Letzte Inspektion:</span> 14.11.2025 inkl. Öl- und Filterwechsel bei ca. 26.100 km</li>
-          <li><span class="label">Batterie:</span> erneuert am 07.11.2025</li>
-          <li><span class="label">Wartung:</span> überwiegend bei Stelter Kfz Handel &amp; Service, 67346 Speyer (Top Werkstatt 2026, auto motor und sport); Wartungsbelege vorhanden</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Zustand & Nutzung</h2>
+      <h2>Historie &amp; Pflege</h2>
       <div class="grid">
         <ul>
           <li><span class="label">Unfallstatus:</span> unfallfrei</li>
+          <li><span class="label">Vorbesitzer:</span> 2 (dritter Halter aktuell)</li>
           <li><span class="label">Lack:</span> nach Kenntnisstand vollständig im Originallack, keine Nachlackierungen an Karosserieteilen</li>
-          <li><span class="label">Gebrauchsspuren:</span> normale, alters- und laufleistungsbedingte Spuren, keine auffälligen Kratzer oder Dellen</li>
-          <li><span class="label">Felgen/Reifen:</span> keine erkennbaren Bordsteinschäden</li>
+        </ul>
+        <p class="note">
+          Die Technik wurde konsequent bei <span class="highlight">Stelter Kfz Handel &amp; Service</span> in Speyer betreut –
+          einer freien Meisterwerkstatt, die von <em>auto motor und sport</em> in der Liste „Top Werkstätten 2026“ mit
+          <span class="highlight">98,7 von 100 Punkten</span> geführt wird. Sämtliche Arbeiten sind anhand der Rechnungen
+          nachvollziehbar dokumentiert. Der BULLITT war bei mir ein bewusst genutzter Daily Driver und keine reine
+          Garagen-Trophäe. Er stand auf einem privaten Parkplatz und wurde technisch wie optisch laufend gepflegt.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technischer &amp; optischer Zustand</h2>
+      <div class="grid">
+        <ul>
+          <li><span class="label">HU/AU:</span> neu – TÜV am 14.11.2025 ohne Beanstandungen erneuert</li>
+          <li><span class="label">Letzte Inspektion:</span> 14.11.2025 inkl. Öl- und Filterwechsel bei ca. 26.100&nbsp;km</li>
+          <li><span class="label">Batterie:</span> erneuert am 07.11.2025</li>
+          <li><span class="label">Bereifung:</span> Sommerkompletträder im Kaufpreis enthalten; zusätzlicher Winterkomplettradsatz (Neupreis 2.570&nbsp;€, Laufleistung ca. 5.000&nbsp;km) kann für 1.000&nbsp;€ Aufpreis übernommen werden</li>
+          <li><span class="label">Felgen/Reifen:</span> Felgen und Reifen ohne erkennbare Bordsteinschäden</li>
           <li><span class="label">Innenraum:</span> gepflegt, keine ungewöhnlichen Abnutzungsspuren</li>
         </ul>
       </div>
     </section>
 
     <section>
-      <h2>Unterlagen & Zubehör</h2>
+      <h2>Unterlagen &amp; Zubehör</h2>
       <div class="grid">
         <ul>
           <li><span class="label">Schlüssel:</span> 2 Funkschlüssel</li>
-          <li><span class="label">Dokumente:</span> Bordmappe mit Original-Serviceheft, Wartungs- und Reparaturrechnungen</li>
-          <li><span class="label">Heckdeckel:</span> originale Bullitt-Heckklappe + neutrale Heckklappe</li>
-          <li><span class="label">Start/Stop-Button:</span> originaler Engine-Start/Stop-Button + BULLITT Engine-Start/Stop-Button von 5 Spurs</li>
+          <li><span class="label">Dokumente:</span> Bordmappe mit Original-Serviceheft sowie Wartungs- und Reparaturrechnungen vorhanden</li>
+          <li><span class="label">Heckdeckel:</span> originale Bullitt-Heckklappe, zusätzlich neutrale Heckklappe (aktuell montiert)</li>
+          <li><span class="label">Start/Stop-Button:</span> BULLITT Engine-Start/Stop-Button von 5 Spurs; originaler Engine-Start/Stop-Button ebenfalls vorhanden</li>
         </ul>
       </div>
     </section>
 
     <section>
-      <h2>Bereifung & Preis</h2>
+      <h2>Emotionale Note</h2>
+      <p class="note">
+        Der Bullitt ist für mich die seltene Kombination aus Understatement und echtem „Headturner“. Äußerlich wirkt er bewusst
+        zurückhaltend, aber der klare V8-Sound und das manuelle Getriebe machen jede Fahrt – vor allem auf der Landstraße – sehr
+        direkt und emotional. Man fährt dieses Auto nicht nebenbei, man ist immer bewusst beteiligt.
+      </p>
+    </section>
+
+    <section>
+      <h2>Rahmen &amp; Preis</h2>
       <div class="price-block">
-        <p class="price">Fahrzeugpreis mit Sommerbereifung: 50.450 €</p>
-        <p>Optionaler Winterkomplettradsatz: 1.000 € Aufpreis (Neupreis 2.570 €, Laufleistung ca. 5.000 km)</p>
-        <p>Gesamtpreis inkl. Winterradsatz: 51.450 €</p>
-        <p class="note">Verkauf aufgrund Fahrzeugwechsel (kein Notverkauf).</p>
+        <p class="price">Fahrzeugpreis mit Sommerbereifung: 50.450&nbsp;€</p>
+        <p>Optionaler Winterkomplettradsatz: 1.000&nbsp;€ Aufpreis (Neupreis 2.570&nbsp;€, ca. 5.000&nbsp;km Laufleistung)</p>
+        <p>Gesamtpreis inkl. Winterradsatz: 51.450&nbsp;€</p>
+        <p class="note">Verkauf erfolgt aufgrund Fahrzeugwechsel (kein Notverkauf).</p>
       </div>
     </section>
 
     <footer>
-      <div><span class="label">Standort:</span> [Stadt/PLZ eintragen]</div>
-      <div><span class="label">Kontakt:</span> [Telefon / E-Mail eintragen]</div>
+      <div><span class="label">Standort:</span> Rheinland-Pfalz (genauer Ort auf Anfrage)</div>
+      <div><span class="label">Kontakt:</span> wird bei Interesse direkt mitgeteilt</div>
       <div class="note">Besichtigung und Probefahrt nach Absprache. Nur ernstgemeinte Anfragen.</div>
     </footer>
   </div>

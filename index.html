@@ -117,6 +117,29 @@
       font-size: 1.05rem;
       font-weight: 600;
     }
+    /* Glassmorphism-Galerie */
+    .gallery-shell {
+      margin-top: 4px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 18px 40px rgba(0,0,0,0.6);
+      padding: 12px;
+      max-height: 480px;
+      overflow-y: auto;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+    .gallery-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .gallery-grid img {
+      width: 100%;
+      border-radius: 10px;
+      display: block;
+    }
     footer {
       margin-top: 18px;
       font-size: 0.85rem;
@@ -137,6 +160,7 @@
       .page { padding: 16px; }
       header { flex-direction: column; align-items: flex-start; }
       .hero-img { width: 100%; }
+      .gallery-shell { max-height: 360px; }
     }
   </style>
 </head>
@@ -151,7 +175,7 @@
         <div class="tag">Verkauf aufgrund Fahrzeugwechsel (kein Notverkauf)</div>
       </div>
       <div class="hero-img">
-        <img src="bullitt-hero.jpg" alt="Ford Mustang BULLITT LP 1824 seitliche Ansicht">
+        <img src="1.png" alt="Ford Mustang BULLITT LP 1824 seitliche Ansicht">
       </div>
     </header>
 
@@ -241,6 +265,25 @@
           <li><span class="label">Heckdeckel:</span> originale Bullitt-Heckklappe, zusätzlich neutrale Heckklappe (aktuell montiert)</li>
           <li><span class="label">Start/Stop-Button:</span> BULLITT Engine-Start/Stop-Button von 5 Spurs; originaler Engine-Start/Stop-Button ebenfalls vorhanden</li>
         </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Bildgalerie</h2>
+      <div class="gallery-shell">
+        <div class="gallery-grid">
+          <img src="1.png" alt="Ford Mustang BULLITT – Foto 1">
+          <img src="2.png" alt="Ford Mustang BULLITT – Foto 2">
+          <img src="3.png" alt="Ford Mustang BULLITT – Foto 3">
+          <img src="4.png" alt="Ford Mustang BULLITT – Foto 4">
+          <img src="5.png" alt="Ford Mustang BULLITT – Foto 5">
+          <img src="6.png" alt="Ford Mustang BULLITT – Foto 6">
+          <img src="7.png" alt="Ford Mustang BULLITT – Foto 7">
+          <img src="8.png" alt="Ford Mustang BULLITT – Foto 8">
+          <img src="9.png" alt="Ford Mustang BULLITT – Foto 9">
+          <img src="10.png" alt="Ford Mustang BULLITT – Foto 10">
+          <img src="11.png" alt="Ford Mustang BULLITT – Foto 11">
+        </div>
       </div>
     </section>
 
